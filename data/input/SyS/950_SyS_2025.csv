@@ -1,0 +1,24 @@
+;;;;;;;;;;IGNACIONICOLASSORIA@PROD.WORLD
+;;;;;;;;;;24/04/2026 11:16:52
+;;;;;;;;;;cg_l_balss_cta
+;;;PARAMETROS DEL BALANCE DE SUMAS Y SALDOS
+
+;;;;Ejercicio ;2025
+;;;Fecha de Asiento del ;01/01/2025 00:00:00  al  31/12/2025 00:00:00
+
+;;;Registracion Manual;M
+;;;Registracion Automatica;A
+;;;Asiento de Cierre;
+;;;Imputacion Presupuestaria;P
+;;;Imputacion Extrapresupuestaria;E
+;;;Imputacion Extrapresupuestaria Ej.;R
+;;;Imputacion Presupuestaria Ej. Ant.;X
+;;;Servicio/s;950 - CONSEJO ECONOMICO Y SOCIAL
+
+;;Saldo Inicial;;Movimientos;;Saldo Final
+Cuenta;Descripción;Debe;Haber;Debe;Haber;Debe;Haber
+1.1.3.01.0016;FONDOS EN PODER DE AC;0;0;2753910601,4;2753910601,4;0;0
+2.1.1.01.0012;TRANSFERENCIAS A PAGAR;0;0;3410319070,8;3410319070,8;0;0
+4.1.6.01.0002;CONTRIBUCIONES;0;0;0;2753910601,4;0;2753910601,4
+5.1.3.01.0001;TRANSFERENCIAS CORRIENTES;0;0;3410319070,8;656408469,4;2753910601,4;0
+; Total  :;0;0;9574548743;9574548743;2753910601,4;2753910601,4

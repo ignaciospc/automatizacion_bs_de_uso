@@ -1,0 +1,20 @@
+;;;;;;;;;;IGNACIONICOLASSORIA@PROD.WORLD
+;;;;;;;;;;24/04/2026 11:13:56
+;;;;;;;;;;cg_l_balss_cta
+;;;PARAMETROS DEL BALANCE DE SUMAS Y SALDOS
+
+;;;;Ejercicio ;2025
+;;;Fecha de Asiento del ;01/01/2025 00:00:00  al  31/12/2025 00:00:00
+
+;;;Registracion Manual;M
+;;;Registracion Automatica;A
+;;;Asiento de Cierre;
+;;;Imputacion Presupuestaria;P
+;;;Imputacion Extrapresupuestaria;E
+;;;Imputacion Extrapresupuestaria Ej.;R
+;;;Imputacion Presupuestaria Ej. Ant.;X
+;;;Servicio/s;601 - INSTITUTO DE JUEGOS DE APUESTAS DE LA CABA
+
+;;Saldo Inicial;;Movimientos;;Saldo Final
+Cuenta;Descripción;Debe;Haber;Debe;Haber;Debe;Haber
+; Total  :;0;0;0;0;0;0
